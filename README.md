@@ -1,6 +1,6 @@
 <h1 align="center">✨ Fullstack Chat & Video Calling App ✨</h1>
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+
 
 Highlights:
 
@@ -53,3 +53,21 @@ cd frontend
 npm install
 npm run dev
 ```
+
+
+
+
+echo "# Chat-with-Video-Call-Web-Application-MERN-" >> README.md
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/KpCodeTech/Chat-with-Video-Call-Web-Application-MERN-.git
+git push -u origin main
+
+
+
+…or push an existing repository from the command line
+git remote add origin https://github.com/KpCodeTech/Chat-with-Video-Call-Web-Application-MERN-.git
+git branch -M main
+git push -u origin main
